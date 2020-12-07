@@ -3,3 +3,15 @@
 ## [M.R Ohana ilio](https://app.lucidchart.com/lucidchart/invitations/accept/4144741c-8152-4275-9d14-f7b846527a1e)
 
 # Inventario de servicios 
+
+## Fundaciones
+
+## Mascotas
+
+## Usuarios
+
+## Adopciones
+
+## Denuncias
+
+## Reportes
