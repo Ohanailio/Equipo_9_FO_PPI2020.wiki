@@ -17,3 +17,5 @@
 ## Denuncias
 ![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Denuncias1.jpg)
 ## Reportes
+![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Reportes1.jpg)
+![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Reportes2.jpg)
