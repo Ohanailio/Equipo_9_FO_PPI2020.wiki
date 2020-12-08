@@ -8,8 +8,8 @@
 ![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Fundaciones1.jpg)
 ![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Fundaciones2.jpg)
 ## Mascotas
-![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Mascotass2.jpg)
-![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Mascotass2.jpg)
+![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Mascotas1.jpg)
+![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Mascotas2.jpg)
 ## Usuarios
 ![](https://github.com/Ohanailio/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Usuarios1.jpg)
 ## Adopciones
